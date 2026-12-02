@@ -23,7 +23,7 @@
   <!-- All text below is filled from Admin → About Page (data/about.json) -->
 
   <!-- ============ BANNER ============ -->
-  <header class="page-banner about-banner">
+  <header class="page-banner about-banner" data-banner-video>
     <div class="page-banner-overlay"></div>
     <div class="page-banner-content">
       <h1 id="introTitle">About The Living Canvas</h1>
@@ -36,15 +36,24 @@
     <div class="ab-intro-body reveal" id="introBody"></div>
   </section>
 
+  <!-- ============ ARTWORK STRIP (images from the exhibition, scrolling slowly) ============ -->
+  <section class="ab-strip" id="abStrip" aria-label="Works from the exhibition" hidden>
+    <div class="ab-strip-track" id="abStripTrack"></div>
+  </section>
+
   <!-- ============ STATEMENT ============ -->
   <section class="ab-statement parallax" id="statementSection">
     <div class="ab-statement-overlay"></div>
-    <blockquote class="ab-statement-text reveal" id="statement"></blockquote>
+    <figure class="ab-statement-fig reveal">
+      <blockquote class="ab-statement-text" id="statement"></blockquote>
+      <figcaption class="ab-statement-credit" id="statementCredit" hidden></figcaption>
+    </figure>
   </section>
 
   <!-- ============ MISSION + VISION ============ -->
   <section class="ab-mv ab-container">
     <article class="ab-mv-card ab-mission reveal">
+      <div class="ab-mv-img" id="missionImg" aria-hidden="true"></div>
       <span class="ab-mv-icon" aria-hidden="true">
         <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5" fill="currentColor"/></svg>
       </span>
@@ -52,6 +61,7 @@
       <div id="missionBody"></div>
     </article>
     <article class="ab-mv-card ab-vision reveal">
+      <div class="ab-mv-img" id="visionImg" aria-hidden="true"></div>
       <span class="ab-mv-icon" aria-hidden="true">
         <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>
       </span>
@@ -64,7 +74,20 @@
   <section class="ab-objectives">
     <div class="ab-container">
       <h2 class="ab-section-title reveal" id="objectivesTitle">Our objectives</h2>
-      <div class="ab-obj-grid" id="objectives"></div>
+    </div>
+
+    <!-- 3D ring of colour-coded cards: turns on its own, drag / swipe or use the arrows -->
+    <div class="ab-ring" id="objRing">
+      <div class="ab-ring-stage" id="objectives"></div>
+    </div>
+    <div class="ab-ring-nav">
+      <button class="ab-ring-btn" id="objPrev" aria-label="Previous objective">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
+      </button>
+      <div class="ab-ring-dots" id="objDots"></div>
+      <button class="ab-ring-btn" id="objNext" aria-label="Next objective">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>
+      </button>
     </div>
   </section>
 

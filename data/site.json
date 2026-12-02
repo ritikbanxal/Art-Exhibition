@@ -2,7 +2,7 @@
   "name": "The Living Canvas",
   "tagline": "Exploring Life Through Science and Art.",
   "email": "livingcanvas2024@gmail.com",
-  "location": "Your venue, City",
+  "location": "",
   "instagram": "#",
   "youtube": "#",
   "submissionForm": "",
@@ -23,5 +23,7 @@
     {
       "image": "/uploads/intro-5-eclipse-name.svg"
     }
-  ]
+  ],
+  "bannerVideo": "/uploads/founder/lab-work.mp4",
+  "bannerPoster": "/uploads/founder/lab-work-poster.jpg"
 }

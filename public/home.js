@@ -96,7 +96,7 @@
     // Years badge + "Years running": only when a founding year is set (Admin → About Page)
     const founded = Number(about.founded) || 0;
     if (founded) {
-      $("aboutYears").textContent = `${new Date().getFullYear() - founded}+`;
+      $("aboutYears").textContent = `${new Date().getFullYear() - founded}`;
     } else {
       // No year: show the site's initials in the badge ("The Living Canvas" → "LC")
       const name = (window.SITE && window.SITE.name) || "";
@@ -117,7 +117,6 @@
     };
     document.querySelectorAll("[data-count]").forEach((el) => {
       el.dataset.target = values[el.dataset.count] || 0;
-      if (el.dataset.count === "years") el.dataset.suffix = "+";
     });
     const io = new IntersectionObserver((entries) => {
       entries.forEach((e) => {

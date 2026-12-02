@@ -121,3 +121,10 @@ $("filters").addEventListener("click", (e) => {
 });
 
 load();
+
+// Banner picture: the current exhibition's cover image
+fetch("/api/exhibitions").then((r) => r.json()).then((list) => {
+  const cover = list[0] && list[0].cover;
+  const banner = document.querySelector(".md-banner");
+  if (cover && banner) banner.style.backgroundImage = `url("${cover.replace(/"/g, "%22")}")`;
+}).catch(() => {});

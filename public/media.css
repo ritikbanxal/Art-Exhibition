@@ -174,3 +174,7 @@ a.md-row:hover .md-arrow { color: var(--accent); transform: translate(3px, -3px)
   .md-type { display: none; }
   .md-title { font-size: 15px; }
 }
+
+/* Banner: a picture from the exhibition (set by media.js) behind a dark veil */
+.md-banner { background-size: cover !important; background-position: center !important; }
+.md-banner .page-banner-overlay { background: linear-gradient(180deg, rgba(8,8,12,.6), rgba(8,8,12,.78)); }

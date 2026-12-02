@@ -7,7 +7,8 @@
       "The Living Canvas was founded to bring these discoveries into a broader public space.",
       "Through exhibitions, competitions and educational initiatives, we aim to celebrate the creativity inherent in scientific inquiry, encourage interdisciplinary collaboration and make the life sciences more accessible to audiences of all backgrounds."
     ],
-    "statement": "We believe that science and art are not separate ways of understanding the world, but complementary approaches to discovery, interpretation and imagination."
+    "statement": "We believe that science and art are not separate ways of understanding the world, but complementary approaches to discovery, interpretation and imagination.",
+    "statementCredit": "Elizabeth Chen, Founder"
   },
   "mission": {
     "title": "Our Mission",
@@ -27,19 +28,37 @@
   "objectives": {
     "title": "Our objectives",
     "items": [
-      { "title": "Celebrate Scientific Discovery", "text": "Showcase the extraordinary visual beauty that emerges through life sciences research." },
-      { "title": "Make Science Accessible", "text": "Translate complex scientific concepts into engaging and accessible visual experiences." },
-      { "title": "Connect Disciplines", "text": "Foster meaningful dialogue between scientists, artists and educators." },
-      { "title": "Inspire Future Innovators", "text": "Encourage young people to explore the life sciences through creativity and interdisciplinary thinking." },
-      { "title": "Promote Public Engagement", "text": "Create opportunities for communities to engage with scientific research beyond academic settings." },
-      { "title": "Recognize Creativity", "text": "Celebrate excellence in scientific imagery, artistic interpretation and science communication." }
+      {
+        "title": "Celebrate Scientific Discovery",
+        "text": "Showcase the extraordinary visual beauty that emerges through life sciences research."
+      },
+      {
+        "title": "Make Science Accessible",
+        "text": "Translate complex scientific concepts into engaging and accessible visual experiences."
+      },
+      {
+        "title": "Connect Disciplines",
+        "text": "Foster meaningful dialogue between scientists, artists and educators."
+      },
+      {
+        "title": "Inspire Future Innovators",
+        "text": "Encourage young people to explore the life sciences through creativity and interdisciplinary thinking."
+      },
+      {
+        "title": "Promote Public Engagement",
+        "text": "Create opportunities for communities to engage with scientific research beyond academic settings."
+      },
+      {
+        "title": "Recognize Creativity",
+        "text": "Celebrate excellence in scientific imagery, artistic interpretation and science communication."
+      }
     ]
   },
   "founder": {
     "heading": "Meet Our Founder",
     "name": "Elizabeth Chen",
     "role": "Founder & Curator, The Living Canvas",
-    "photo": "",
+    "photo": "/uploads/founder/elizabeth-chen.jpg",
     "paragraphs": [
       "Elizabeth Chen is a student researcher with interdisciplinary interests in biology, neuroscience, psychology and public health.",
       "Her academic journey has been shaped by her curiosity about the complexity of living systems and the biological mechanisms underlying human health, cognition and behaviour. Through her engagement with competitive biology and scientific research, she has developed an appreciation for both the analytical and creative dimensions of scientific discovery.",
@@ -59,5 +78,5 @@
     "signature": "— Elizabeth Chen",
     "signatureRole": "Founder & Curator, The Living Canvas"
   },
-  "founded": null
+  "founded": 2023
 }

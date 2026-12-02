@@ -1,15 +1,5 @@
 [
   {
-    "id": "m-mwxdbqg5cwzw",
-    "outlet": "test",
-    "title": "test",
-    "url": "",
-    "year": 2023,
-    "type": "audio",
-    "featured": false,
-    "quote": ""
-  },
-  {
     "id": "m1",
     "outlet": "Science Weekly",
     "title": "When research becomes art: inside this year's exhibition",
@@ -76,16 +66,6 @@
     "url": "#",
     "year": 2024,
     "type": "article",
-    "featured": false,
-    "quote": ""
-  },
-  {
-    "id": "m8",
-    "outlet": "University Bulletin",
-    "title": "Announcing a new interdisciplinary exhibition",
-    "url": "#",
-    "year": 2023,
-    "type": "pdf",
     "featured": false,
     "quote": ""
   }

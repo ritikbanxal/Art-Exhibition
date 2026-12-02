@@ -86,7 +86,7 @@ const footerHTML = `
       <div class="f-col">
         <h4>Visit</h4>
         <ul>
-          <li>${SITE.location}</li>
+          ${SITE.location ? `<li>${SITE.location}</li>` : ""}
           <li><a href="mailto:${SITE.email}">${SITE.email}</a></li>
         </ul>
       </div>
@@ -94,7 +94,7 @@ const footerHTML = `
 
     <div class="footer-bottom">
       <span>&copy; ${new Date().getFullYear()} ${SITE.name}. All rights reserved.</span>
-      <span>${SITE.location}</span>
+      ${SITE.location ? `<span>${SITE.location}</span>` : ""}
     </div>
   </footer>
   <button class="to-top" id="toTop" aria-label="Back to top">&#8963;</button>`;
@@ -133,6 +133,27 @@ fill("[data-submit-link]", (el) => {
 if (RAW.submissionForm) fill("[data-submit-nav]", (el) => { el.href = RAW.submissionForm; el.target = "_blank"; el.rel = "noopener"; });
 if (!RAW.submissionForm) fill("[data-submit-note]", (el) => (el.textContent = `Questions? Email ${RAW.email}`));
 document.title = document.title.replace(/The Living Canvas/g, RAW.name);
+fill("[data-site-location]", (el) => { if (!RAW.location) el.closest("[data-location-row]")?.remove(); });
+
+// ---------- Banner video (Admin → Settings → Banner video) ----------
+// Any banner with data-banner-video gets the lab video playing silently behind its title.
+// data-video-start="18" starts it at another moment, so pages don't all show the same shot.
+if (RAW.bannerVideo) {
+  const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  fill("[data-banner-video]", (banner) => {
+    const v = document.createElement("video");
+    Object.assign(v, { muted: true, loop: true, playsInline: true, autoplay: !still, preload: "metadata" });
+    v.setAttribute("muted", "");
+    v.setAttribute("aria-hidden", "true");
+    v.className = "banner-video";
+    if (RAW.bannerPoster) v.poster = RAW.bannerPoster;
+    const start = Number(banner.dataset.videoStart) || 0;
+    v.src = RAW.bannerVideo + (start ? `#t=${start}` : "");
+    v.addEventListener("loadeddata", () => v.classList.add("ready"), { once: true });
+    banner.prepend(v);
+    banner.classList.add("has-video");
+  });
+}
 
 // ---------- Menu: "Exhibitions ▾" → every year (newest first) + All exhibitions ----------
 fetch("/api/exhibitions")

@@ -563,6 +563,7 @@ const ABOUT_SECTIONS = [
         { key: "title", label: "Page title", placeholder: "About The Living Canvas" },
         { key: "paragraphs", label: "Text", type: "paragraphs", tall: true, help: "Blank line = new paragraph." },
         { key: "statement", label: "Statement (large quote band)", type: "textarea", help: "Leave empty to hide the band." },
+        { key: "statementCredit", label: "Quote credit", placeholder: "Elizabeth Chen, Founder", help: "Shown under the quote as \"— Elizabeth Chen, Founder\"." },
       ],
     }],
   },
@@ -815,6 +816,14 @@ const SITE_SECTIONS = [
     title: "Pages",
     sub: "Hidden pages keep all their content — they're just removed from the menu, footer and homepage.",
     fields: [{ key: "showMedia", label: "Media Coverage", type: "checkbox", checkLabel: "Show the Media Coverage page in the menu, footer and the press quote on the homepage" }],
+  },
+  {
+    title: "Banner video",
+    sub: "Plays silently behind the About and Contact page titles. Leave empty to show the plain dark banner.",
+    fields: [
+      { key: "bannerVideo", label: "Video", type: "image", media: "video", help: "MP4 or WebM, up to 200 MB. Short clips (10–40 seconds) work best." },
+      { key: "bannerPoster", label: "Still image", type: "image", help: "Shown while the video loads." },
+    ],
   },
   {
     title: "Submissions",
