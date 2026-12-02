@@ -17,3 +17,6 @@ data/feedback.json
 # Local tool settings and the old first-draft copy of the homepage
 .claude/
 art-site/
+
+# client originals (web copies live in public/uploads/founder)
+Photo Video/
