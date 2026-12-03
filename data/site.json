@@ -6,7 +6,7 @@
   "instagram": "#",
   "youtube": "#",
   "submissionForm": "",
-  "showMedia": false,
+  "showMedia": true,
   "introImages": [
     {
       "image": "/uploads/intro-1-orbit.svg"

@@ -96,6 +96,7 @@ ul { list-style: none; }
 
 .nav-links { display: flex; align-items: center; gap: 30px; }
 .nav-links > li { position: relative; }
+.nav-links > li > a, .logo-text { white-space: nowrap; }
 .nav-links a {
   font-size: 13px;
   font-weight: 500;
@@ -375,14 +376,14 @@ ul { list-style: none; }
 /* =========================================================
    Responsive
    ========================================================= */
-/* Menu: tighter spacing on mid-size screens, hamburger below 1100px
-   (the logo + 5 items + the Submit button need about 1080px on one line) */
-@media (max-width: 1240px) {
+/* Menu: tighter spacing on mid-size screens, hamburger below 1200px
+   (the logo + 6 items + the Submit button need about 1180px on one line) */
+@media (max-width: 1340px) {
   .nav-links { gap: 22px; }
   .nav-links a { letter-spacing: .8px; }
   .navbar, .navbar.scrolled { padding-left: 36px; padding-right: 36px; }
 }
-@media (max-width: 1100px) {
+@media (max-width: 1200px) {
   .menu-toggle { display: block; }
   .nav-links {
     position: fixed; top: 0; right: 0;
